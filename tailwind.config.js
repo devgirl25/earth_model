@@ -1,5 +1,5 @@
 /** @type {import('tailwindcss').Config} */
-export default {
+module.exports ={
   content: [
     "./index.html", // if using Vite
     "./src/**/*.{js,ts,jsx,tsx}", // all your React components
