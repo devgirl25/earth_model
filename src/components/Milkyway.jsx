@@ -12,7 +12,7 @@ const MilkyWay = () => {
       {/* Big sphere around Earth */}
       <sphereGeometry args={[50, 64, 64]} />
       {/* side={2} makes texture render inside the sphere */}
-      <meshBasicMaterial map={texture} side={2} />
+      <meshBasicMaterial map={texture} side={2}  />
     </mesh>
   );
 };
